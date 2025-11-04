@@ -1,0 +1,84 @@
+{
+    // IntelliSense を使用して利用可能な属性を学べます。
+    // 既存の属性の説明をホバーして表示します。
+    // 詳細情報は次を確認してください: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "RedBook3",
+            "request": "launch",
+            "mainClass": "RedBook3",
+            "projectName": "コード練習_60c5bb71"
+        },
+        {
+            "type": "java",
+            "name": "RedBook1",
+            "request": "launch",
+            "mainClass": "RedBook1",
+            "projectName": "コード練習_60c5bb71"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "AnimalCheckpoint",
+            "request": "launch",
+            "mainClass": "AnimalCheckpoint",
+            "projectName": "コード練習_60c5bb71"
+        },
+        {
+            "type": "java",
+            "name": "InitTest",
+            "request": "launch",
+            "mainClass": "InitTest",
+            "projectName": "コード練習_60c5bb71"
+        },
+        {
+            "type": "java",
+            "name": "JS01",
+            "request": "launch",
+            "mainClass": "JS01",
+            "projectName": "コード練習_60c5bb71"
+        },
+        {
+            "type": "java",
+            "name": "MonthSeasonExample",
+            "request": "launch",
+            "mainClass": "MonthSeasonExample",
+            "projectName": "コード練習_60c5bb71"
+        },
+        {
+            "type": "java",
+            "name": "RedBook",
+            "request": "launch",
+            "mainClass": "RedBook",
+            "projectName": "コード練習_60c5bb71"
+        },
+        {
+            "type": "java",
+            "name": "Sample",
+            "request": "launch",
+            "mainClass": "Sample",
+            "projectName": "コード練習_60c5bb71"
+        },
+        {
+            "type": "java",
+            "name": "StringMethodsSample",
+            "request": "launch",
+            "mainClass": "StringMethodsSample",
+            "projectName": "コード練習_60c5bb71"
+        },
+        {
+            "type": "java",
+            "name": "SwitchExample",
+            "request": "launch",
+            "mainClass": "SwitchExample",
+            "projectName": "コード練習_60c5bb71"
+        }
+    ]
+}

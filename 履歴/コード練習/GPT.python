@@ -1,0 +1,73 @@
+# Switch to reportlab, which supports full Unicode including Japanese characters
+from reportlab.lib.pagesizes import A4
+from reportlab.pdfgen import canvas
+from reportlab.lib.units import mm
+
+pdf_path = "/mnt/data/Java_Type_Object_Tree_Guide.pdf"
+c = canvas.Canvas(pdf_path, pagesize=A4)
+width, height = A4
+
+# Title
+c.setFont("Helvetica-Bold", 16)
+c.drawCentredString(width / 2, height - 30, "Javaの型とObject継承ツリー完全ガイド")
+
+c.setFont("Helvetica-Bold", 12)
+c.drawString(20 * mm, height - 50 * mm, "1. Javaの型の2大分類")
+c.setFont("Helvetica", 10)
+c.drawString(25 * mm, height - 60 * mm, "Javaには大きく分けて以下の2種類の型があります：")
+c.drawString(28 * mm, height - 70 * mm, "【プリミティブ型（基本型）】")
+c.drawString(32 * mm, height - 77 * mm, "- 値そのものを持つ")
+c.drawString(32 * mm, height - 84 * mm, "- 例：int, double, boolean, char など")
+c.drawString(32 * mm, height - 91 * mm, "- 軽量・高速。オブジェクト指向的な扱いはできない")
+c.drawString(28 * mm, height - 101 * mm, "【参照型（Reference型）】")
+c.drawString(32 * mm, height - 108 * mm, "- オブジェクトのアドレス（参照）を持つ")
+c.drawString(32 * mm, height - 115 * mm, "- 例：String, ArrayList, Object など")
+c.drawString(32 * mm, height - 122 * mm, "- null を持つ可能性あり")
+
+c.setFont("Helvetica-Bold", 12)
+c.drawString(20 * mm, height - 140 * mm, "2. Objectを頂点とする継承ツリー")
+c.setFont("Helvetica", 10)
+c.drawString(25 * mm, height - 150 * mm, "JavaのすべてのクラスはObjectクラスを継承しており、以下のような構造になります：")
+c.drawString(40 * mm, height - 160 * mm, "Object")
+c.drawString(42 * mm, height - 167 * mm, "|")
+c.drawString(20 * mm, height - 174 * mm, "--------------------------------")
+c.drawString(20 * mm, height - 181 * mm, "|        |        |           |")
+c.drawString(20 * mm, height - 188 * mm, "String   Number   Exception   System")
+c.drawString(33 * mm, height - 195 * mm, "|")
+c.drawString(33 * mm, height - 202 * mm, "Integer")
+c.drawString(25 * mm, height - 215 * mm, "すべてのクラスでObjectのメソッド（toString(), equals()など）を使用可能。")
+
+c.setFont("Helvetica-Bold", 12)
+c.drawString(20 * mm, height - 235 * mm, "3. Javaの重要クラス解説")
+c.setFont("Helvetica", 10)
+text = c.beginText(25 * mm, height - 245 * mm)
+text.textLines("""
+【Object】
+- 全クラスの親クラス。toString(), equals(), hashCode() などの基本を提供
+
+【String】
+- 不変（immutable）な文字列クラス
+- "abc" などの文字列リテラルも自動でString型
+- equals()で値を比較、== は参照比較になるので注意
+
+【Integer】
+- intのラッパークラス。オートボクシング/アンボクシング対応
+- Integer.parseInt(), Integer.valueOf() など
+
+【Math】
+- 数学ユーティリティ。すべてstaticメソッド
+- sqrt(), pow(), random() などが使える
+
+【System】
+- 標準出力、終了処理、現在時刻など
+- System.out.println(), System.exit(), currentTimeMillis()
+
+【Exception】
+- すべての例外の親
+- RuntimeException は実行時例外、IOExceptionなどはチェック例外
+""")
+c.drawText(text)
+
+c.showPage()
+c.save()
+pdf_path
